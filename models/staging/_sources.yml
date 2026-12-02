@@ -12,4 +12,8 @@ sources:
     - name: shippers
       description: ผู้ให้บริการขนส่ง/บริษัทขนส่ง
     - name: employees
-      description: ผู้ให้บริการขนส่ง
+      description: พนักงาน
+    - name: products
+      description: สินค้า
+    - name: orders
+      description: คำสั่งซื้อ

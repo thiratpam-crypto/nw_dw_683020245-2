@@ -15,4 +15,4 @@ dbt_packages/
 # Python / OS
 __pycache__/
 *.pyc
-.DS_Store
+.DS_Store.venv_dbt/

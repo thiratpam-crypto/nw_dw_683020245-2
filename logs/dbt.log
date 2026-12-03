@@ -13500,3 +13500,84 @@ Compilation Error
 [0m08:28:24.169179 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70a198bfab10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70a19302dd90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70a19302c9b0>]}
 [0m08:28:24.169713 [debug] [MainThread]: Flushing usage events
 [0m08:28:25.149863 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m08:41:03.807798 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ef48cbffb30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ef48d94efc0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ef48da03e00>]}
+
+
+============================== 08:41:03.811806 | 10705eeb-1b8c-4d96-ba81-7ba731e4a2a0 ==============================
+[0m08:41:03.811806 [info ] [MainThread]: Running with dbt=1.12.8
+[0m08:41:03.812703 [debug] [MainThread]: running dbt with arguments {'send_anonymous_usage_stats': 'True', 'partial_parse': 'True', 'indirect_selection': 'eager', 'version_check': 'True', 'log_path': '/workspaces/nw_dw_683020245-2/logs', 'no_print': 'None', 'profiles_dir': '/workspaces/nw_dw_683020245-2', 'invocation_command': 'dbt run', 'log_cache_events': 'False', 'printer_width': '80', 'use_experimental_parser': 'False', 'fail_fast': 'False', 'empty': 'False', 'use_colors': 'True', 'introspect': 'True', 'log_format': 'default', 'target_path': 'None', 'warn_error': 'None', 'debug': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'cache_selected_only': 'False', 'maximum_seed_size_mib': '1', 'static_parser': 'True', 'quiet': 'False', 'write_json': 'True', 'hints_enabled': 'True'}
+[0m08:41:04.168641 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '10705eeb-1b8c-4d96-ba81-7ba731e4a2a0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ef487ba45f0>]}
+[0m08:41:04.263030 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '10705eeb-1b8c-4d96-ba81-7ba731e4a2a0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ef48e2e0530>]}
+[0m08:41:04.266425 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m08:41:04.432803 [debug] [MainThread]: checksum: be132ecc3bfc984a2ad4f9e1b22235050a76abaea352236dacc2dc325771198c, vars: {}, profile: northwind_dw, target: dev, version: 1.12.8
+[0m08:41:04.808278 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 7 files changed.
+[0m08:41:04.810204 [debug] [MainThread]: Partial parsing: updated file: northwind_dw://models/warehouse/_warehouse.yml
+[0m08:41:04.811160 [debug] [MainThread]: Partial parsing: updated file: northwind_dw://models/warehouse/dim_date.sql
+[0m08:41:04.811969 [debug] [MainThread]: Partial parsing: updated file: northwind_dw://models/warehouse/dim_custumer.sql
+[0m08:41:04.813243 [debug] [MainThread]: Partial parsing: updated file: northwind_dw://models/warehouse/fact_sales.sql
+[0m08:41:04.814542 [debug] [MainThread]: Partial parsing: updated file: northwind_dw://models/warehouse/dim_shipper.sql
+[0m08:41:04.815500 [debug] [MainThread]: Partial parsing: updated file: northwind_dw://models/warehouse/dim_products.sql
+[0m08:41:04.816464 [debug] [MainThread]: Partial parsing: updated file: northwind_dw://models/warehouse/dim_employee.sql
+[0m08:41:05.493076 [warn ] [MainThread]: [[33mWARNING[0m]: Did not find matching node for patch with name 'dim_product' in the 'models' section of file 'models/warehouse/_warehouse.yml'
+[0m08:41:05.707324 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Compilation Error
+  Model 'model.northwind_dw.fact_sales' (models/warehouse/fact_sales.sql) depends on a node named 'dim_customer' which was not found
+[0m08:41:05.708991 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 2.0863955, "process_in_blocks": "27528", "process_kernel_time": 0.344894, "process_mem_max_rss": "135988", "process_out_blocks": "16", "process_user_time": 3.109958}
+[0m08:41:05.709742 [debug] [MainThread]: Command `dbt run` failed at 08:41:05.709629 after 2.09 seconds
+[0m08:41:05.710314 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ef48e266780>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ef487bfdfd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ef4875569c0>]}
+[0m08:41:05.710869 [debug] [MainThread]: Flushing usage events
+[0m08:41:06.625635 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m08:41:53.222052 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7762247ef650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x776225bde0c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7762238fccb0>]}
+
+
+============================== 08:41:53.225267 | e3437b52-6dd9-4ef0-89b1-39bcd7134fbc ==============================
+[0m08:41:53.225267 [info ] [MainThread]: Running with dbt=1.12.8
+[0m08:41:53.226216 [debug] [MainThread]: running dbt with arguments {'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt build --select staging dim_customer dim_employee dim_product dim_date', 'introspect': 'True', 'fail_fast': 'False', 'debug': 'False', 'warn_error': 'None', 'maximum_seed_size_mib': '1', 'use_experimental_parser': 'False', 'empty': 'False', 'target_path': 'None', 'profiles_dir': '/workspaces/nw_dw_683020245-2', 'write_json': 'True', 'printer_width': '80', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'log_path': '/workspaces/nw_dw_683020245-2/logs', 'partial_parse': 'True', 'use_colors': 'True', 'quiet': 'False', 'no_print': 'None', 'version_check': 'True', 'log_format': 'default', 'send_anonymous_usage_stats': 'True', 'cache_selected_only': 'False', 'static_parser': 'True', 'hints_enabled': 'True'}
+[0m08:41:53.517108 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'e3437b52-6dd9-4ef0-89b1-39bcd7134fbc', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x776223774e60>]}
+[0m08:41:53.591088 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'e3437b52-6dd9-4ef0-89b1-39bcd7134fbc', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x776225bde0c0>]}
+[0m08:41:53.593407 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m08:41:53.707923 [debug] [MainThread]: checksum: be132ecc3bfc984a2ad4f9e1b22235050a76abaea352236dacc2dc325771198c, vars: {}, profile: northwind_dw, target: dev, version: 1.12.8
+[0m08:41:53.851930 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 7 files changed.
+[0m08:41:53.853246 [debug] [MainThread]: Partial parsing: updated file: northwind_dw://models/warehouse/_warehouse.yml
+[0m08:41:53.854003 [debug] [MainThread]: Partial parsing: updated file: northwind_dw://models/warehouse/dim_employee.sql
+[0m08:41:53.854747 [debug] [MainThread]: Partial parsing: updated file: northwind_dw://models/warehouse/dim_products.sql
+[0m08:41:53.855418 [debug] [MainThread]: Partial parsing: updated file: northwind_dw://models/warehouse/dim_custumer.sql
+[0m08:41:53.856057 [debug] [MainThread]: Partial parsing: updated file: northwind_dw://models/warehouse/dim_shipper.sql
+[0m08:41:53.856685 [debug] [MainThread]: Partial parsing: updated file: northwind_dw://models/warehouse/dim_date.sql
+[0m08:41:53.857418 [debug] [MainThread]: Partial parsing: updated file: northwind_dw://models/warehouse/fact_sales.sql
+[0m08:41:54.561743 [warn ] [MainThread]: [[33mWARNING[0m]: Did not find matching node for patch with name 'dim_product' in the 'models' section of file 'models/warehouse/_warehouse.yml'
+[0m08:41:54.831272 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Compilation Error
+  Model 'model.northwind_dw.fact_sales' (models/warehouse/fact_sales.sql) depends on a node named 'dim_customer' which was not found
+[0m08:41:54.834362 [debug] [MainThread]: Resource report: {"command_name": "build", "command_success": false, "command_wall_clock_time": 1.6998767, "process_in_blocks": "0", "process_kernel_time": 0.300145, "process_mem_max_rss": "135580", "process_out_blocks": "16", "process_user_time": 3.195607}
+[0m08:41:54.835880 [debug] [MainThread]: Command `dbt build` failed at 08:41:54.835713 after 1.70 seconds
+[0m08:41:54.836937 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7762239467e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x77621dd87e00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x77621e4da660>]}
+[0m08:41:54.838139 [debug] [MainThread]: Flushing usage events
+[0m08:41:55.780041 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m08:42:01.037935 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79f06b7e0b30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79f06bfb3d40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79f06d542c90>]}
+
+
+============================== 08:42:01.041117 | 0907eb0f-3cc6-4791-aadf-8358375b9fab ==============================
+[0m08:42:01.041117 [info ] [MainThread]: Running with dbt=1.12.8
+[0m08:42:01.042015 [debug] [MainThread]: running dbt with arguments {'invocation_command': 'dbt build --select staging dim_customer dim_employee dim_product dim_date', 'quiet': 'False', 'introspect': 'True', 'empty': 'False', 'profiles_dir': '/workspaces/nw_dw_683020245-2', 'static_parser': 'True', 'maximum_seed_size_mib': '1', 'partial_parse': 'True', 'cache_selected_only': 'False', 'debug': 'False', 'fail_fast': 'False', 'hints_enabled': 'True', 'use_colors': 'True', 'target_path': 'None', 'log_path': '/workspaces/nw_dw_683020245-2/logs', 'send_anonymous_usage_stats': 'True', 'printer_width': '80', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True', 'log_cache_events': 'False', 'warn_error': 'None', 'version_check': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'log_format': 'default', 'indirect_selection': 'eager'}
+[0m08:42:01.327396 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '0907eb0f-3cc6-4791-aadf-8358375b9fab', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79f06aac6270>]}
+[0m08:42:01.406829 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '0907eb0f-3cc6-4791-aadf-8358375b9fab', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79f06b6f5190>]}
+[0m08:42:01.409973 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m08:42:01.590790 [debug] [MainThread]: checksum: be132ecc3bfc984a2ad4f9e1b22235050a76abaea352236dacc2dc325771198c, vars: {}, profile: northwind_dw, target: dev, version: 1.12.8
+[0m08:42:01.731566 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 7 files changed.
+[0m08:42:01.732626 [debug] [MainThread]: Partial parsing: updated file: northwind_dw://models/warehouse/_warehouse.yml
+[0m08:42:01.733225 [debug] [MainThread]: Partial parsing: updated file: northwind_dw://models/warehouse/dim_shipper.sql
+[0m08:42:01.733712 [debug] [MainThread]: Partial parsing: updated file: northwind_dw://models/warehouse/dim_date.sql
+[0m08:42:01.734362 [debug] [MainThread]: Partial parsing: updated file: northwind_dw://models/warehouse/dim_employee.sql
+[0m08:42:01.734912 [debug] [MainThread]: Partial parsing: updated file: northwind_dw://models/warehouse/dim_custumer.sql
+[0m08:42:01.735491 [debug] [MainThread]: Partial parsing: updated file: northwind_dw://models/warehouse/fact_sales.sql
+[0m08:42:01.736050 [debug] [MainThread]: Partial parsing: updated file: northwind_dw://models/warehouse/dim_products.sql
+[0m08:42:02.279402 [warn ] [MainThread]: [[33mWARNING[0m]: Did not find matching node for patch with name 'dim_product' in the 'models' section of file 'models/warehouse/_warehouse.yml'
+[0m08:42:02.601616 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Compilation Error
+  Model 'model.northwind_dw.fact_sales' (models/warehouse/fact_sales.sql) depends on a node named 'dim_customer' which was not found
+[0m08:42:02.602945 [debug] [MainThread]: Resource report: {"command_name": "build", "command_success": false, "command_wall_clock_time": 1.6512567, "process_in_blocks": "0", "process_kernel_time": 0.312696, "process_mem_max_rss": "135932", "process_out_blocks": "16", "process_user_time": 3.247539}
+[0m08:42:02.603621 [debug] [MainThread]: Command `dbt build` failed at 08:42:02.603503 after 1.65 seconds
+[0m08:42:02.604151 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79f06b7e0b30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79f065a7c320>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79f065087e00>]}
+[0m08:42:02.604652 [debug] [MainThread]: Flushing usage events
+[0m08:42:03.527321 [debug] [MainThread]: An error was encountered while trying to flush usage events

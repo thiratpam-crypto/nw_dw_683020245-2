@@ -16,7 +16,7 @@ select
     dc.customer_key,
     de.employee_key,
     dp.product_key,
-    coalesce(ds.shipper_key, 0) as shipper_key,
+    coalesce(ds.shippers_key, 0) as shipper_key,
 
     -- degenerate dimension (2 คอลัมน์)
     od.source_system,
@@ -36,15 +36,15 @@ select
     o.shipped_date,
     o.paid_date,
     current_timestamp as insertion_timestamp
-from order_details as od
-inner join orders as o
-    on od.source_system = o.source_system
-    and od.order_id = o.order_id
-inner join {{ ref('dim_customer') }} as dc
+from order_details od
+join orders o
+    on od.order_id = o.order_id
+    and od.source_system = o.source_system
+left join {{ ref('dim_customer') }} dc 
     on o.customer_id = dc.customer_id
-inner join {{ ref('dim_employee') }} as de
+left join {{ ref('dim_employee') }} de 
     on o.employee_id = de.employee_id
-inner join {{ ref('dim_product') }} as dp
+left join {{ ref('dim_product') }} dp 
     on od.product_id = dp.product_id
-left join {{ ref('dim_shipper') }} as ds
+left join {{ ref('dim_shipper') }} ds 
     on o.shipper_id = ds.shipper_id

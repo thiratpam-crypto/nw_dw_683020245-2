@@ -4,7 +4,7 @@ select
     customer_id,
     employee_id,
     shipper_id,
-    order_date,
+    cast(try_strptime(order_date, '%m/%d/%Y') as date) as order_date,
     shipped_date,
     paid_date,
     payment_type,
